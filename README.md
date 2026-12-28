@@ -1,4 +1,4 @@
-# Nuclear Option - MFD Video Player
+# Nuclear Option - MFD Video Player(Dean's Additions)
 
 Play custom videos and stream YouTube/Twitch on your cockpit MFD screens. Drop video files into the plugin folder, or enter a URL to stream live content on your tactical displays.
 
