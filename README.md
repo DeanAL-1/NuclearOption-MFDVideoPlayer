@@ -84,21 +84,7 @@ Config file is generated at `BepInEx\config\com.noms.mfdvideoplayer.cfg` after f
 | YtDlpPath | (auto) | Path to yt-dlp.exe (auto-detects from plugins folder or PATH) |
 
 ## Changelog
-
-### v2.0.0
-- YouTube and Twitch URL streaming support via yt-dlp
-- Twitch live stream support with ffmpeg segment capture and double-buffering
-- Source selection UI (local files / stream URL)
-- URL input dialog with Ctrl+V paste support
-- Per-screen selection when multiple MFD screens are available
-- Live stream HUD with segment counter
-- Auto-detection of yt-dlp and ffmpeg from plugins folder, BepInEx root, game root, or PATH
-
-### v1.0.0
-- Local video file playback on MFD tactical screens
-- Multi-file switching with Page Up/Down
-- Volume control and loop toggle
-- On-screen playback HUD
+See changes in the release page.
 
 ## Notes
 
